@@ -38,3 +38,17 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #747871;
 }
+
+/* Force hide Netlify feedback drawer / badge */
+netlify-drawer,
+[data-netlify-drawer],
+#netlify-drawer,
+div[class*="netlify-drawer"],
+div[data-netlify-deploy-id],
+iframe[src*="netlify"],
+div[id*="netlify"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
